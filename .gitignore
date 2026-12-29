@@ -1,0 +1,46 @@
+# ==========================================
+# Environment & Secret Variables (Keep Private)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+secrets.*
+config.local.php
+db.local.php
+docker-compose.override.yml
+
+# ==========================================
+# Server-Side User Uploads & Media
+# ==========================================
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+# ==========================================
+# Logs, Backups & Temporary Files
+# ==========================================
+*.log
+*.bak
+*.tmp
+*.swp
+error_log
+php_errors.log
+
+# ==========================================
+# Dependencies & Build Artifacts
+# ==========================================
+vendor/
+node_modules/
+
+# ==========================================
+# IDE & OS Files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
